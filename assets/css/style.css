@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  background-color: #000000;
+}
+
+.hero h1 {
+  font-size: 50px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.hero-image {
+  width: 100%;
+}
+
+.description {
+  padding: 76px 0 66px;
+}
+
+.content-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.description-text, .description-image {
+  display: flex;
+  flex: 1;
+}
+
+.description-text {
+  flex-direction: column;
+  gap: 18px;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.description-image img {
+  max-width: 100%;
+}
+
+.features {
+  padding: 75px 0;
+  background-color: #1e1a13;
+}
+
+.features .container {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.features h2 {
+  font-size: 40px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.features-row {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  min-width: 180px;
+}
+
+.feature p {
+  font-size: 25px;
+  font-weight: 300;
+}
+
+.gallery {
+  padding: 73px 0;
+}
+
+.gallery-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.gallery-row img {
+  width: 316px;
+  height: 202px;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 39px 16px;
+  background-color: #1e1a13;
+  text-align: center;
+}
+
+.footer p,.footer a {
+  font-size: 20px;
+  font-weight: 300;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration:underline;
+}
+
